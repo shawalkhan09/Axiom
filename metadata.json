@@ -1,0 +1,6 @@
+{
+  "name": "Axiom AI Lab",
+  "description": "Interactive Artificial Intelligence course workbench for state-space search, adversarial alpha-beta game trees, and Markov Decision Process value iteration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
